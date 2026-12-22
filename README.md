@@ -59,11 +59,10 @@ A full-stack tracker for placement and interview experiences, with AI-powered in
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aryamore05&theme=tokyonight" alt="Languages by repository" />
 </p>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=aryamore05&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution activity graph" />
+<img src="https://ghchart.rshah.org/6366f1/aryamore05" width="100%" alt="Contribution graph" />
 
 ## Connect
 
-**GitHub:** [@aryamore05](https://github.com/aryamore05)<br />
 **Email:** [aryamore405@gmail.com](mailto:aryamore405@gmail.com)
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F1225,50:4F46E5,100:A78BFA&height=100&section=footer" width="100%" alt="" />

@@ -1,97 +1,69 @@
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F1225,50:4F46E5,100:A78BFA&height=200&section=header&text=Arya%20More&fontSize=52&fontColor=ffffff" width="100%" alt="Arya More" />
+</p>
 
-<div align="center">
+<h3 align="center">Computer Engineering Student | Full-Stack Developer</h3>
 
-# Hi, I'm Arya More 👋
+<p align="center">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&color=A78BFA&center=true&vCenter=true&width=420&lines=I+build+web+apps+and+ship+them;MERN%2C+from+interface+to+database;Practising+DSA+in+Java" alt="I build web apps and ship them" />
+</p>
 
-### Computer Engineering Student | Full-Stack Developer
+## About me
 
-Building practical web applications and exploring how technology can solve real-world problems.
+I’m a third-year Computer Engineering student at SPPU, Pune, heading towards software engineering and full-stack development. I like turning practical problems into apps people can use, and I practise data structures and algorithms in Java.
 
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/aryamore05)
+## Featured projects
 
-</div>
+### Acadexa
+A MERN platform where engineering students browse, preview, upload, download, review and report academic resources, with authentication and Cloudinary storage.
 
----
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb" height="36" alt="React, Node.js, Express, MongoDB" />
 
-## About Me
+**[Open the live app](https://acadexa-mu.vercel.app/)**
 
-- 🎓 Third-year Computer Engineering student at SPPU, Pune.
-- 💻 Interested in full-stack development and software engineering.
-- 🚀 Building practical applications using the MERN stack.
-- 🧠 Strengthening my problem-solving and Data Structures & Algorithms skills using Java.
-- 🌱 Continuously learning, building, and improving through hands-on projects.
+### Experivo
+A full-stack tracker for placement and interview experiences, with AI-powered insights and career mentoring through Gemini.
 
-## Featured Projects
+<img src="https://skillicons.dev/icons?i=react,nodejs,express,mongodb" height="36" alt="React, Node.js, Express, MongoDB" />
 
-### 📚 Acadexa
-**Upload, Discover & Empower Student Learning Instantly**
+**[Open the live app](https://experivo.vercel.app/)**
 
-A MERN-based academic resource-sharing platform built for engineering students. Users can discover, preview, upload, download, and review academic notes.
+## More projects
 
-**Tech:** React.js · Node.js · Express.js · MongoDB · Cloudinary
+| Project | What it does | Built with |
+|---|---|---|
+| [Somewhere](https://github.com/aryamore05/Somewhere) | Semantic search over your own notes | Python, Next.js, Qdrant, Ollama |
+| [LegalAssist](https://github.com/aryamore05/LegalAssist) | Legal Q&A, case tracking, lawyer discovery | MERN |
+| [DepositProof](https://github.com/aryamore05/depositproof) | Rental condition records and PDF reports | React, TypeScript, Supabase |
+| [TasteTrail](https://github.com/aryamore05/TasteTrial) | Recipes from the ingredients you have | MERN |
+| [EcoSnap](https://github.com/aryamore05/EcoSnap) | Waste identification from a photo | React, TypeScript, Ollama |
 
-[Live Demo](https://acadexa-mu.vercel.app/) · [Source Code](https://github.com/aryamore05)
+## Tech stack
 
-### 💡 Experivo
-**Real Experiences. Smarter Preparation.**
+**Languages**<br />
+<img src="https://skillicons.dev/icons?i=java,js,ts,python" height="44" alt="Java, JavaScript, TypeScript, Python" />
 
-A full-stack platform for tracking placement and interview experiences, with AI-powered insights and career mentoring to help students prepare more effectively.
+**Frontend**<br />
+<img src="https://skillicons.dev/icons?i=html,css,react,vite,tailwind,nextjs" height="44" alt="HTML, CSS, React, Vite, Tailwind, Next.js" />
 
-**Tech:** React.js · Node.js · Express.js · MongoDB · Gemini AI
+**Backend and databases**<br />
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,supabase" height="44" alt="Node.js, Express, MongoDB, Supabase" />
 
-[Live Demo](https://experivo.vercel.app/) · [Source Code](https://github.com/aryamore05)
+**Tools**<br />
+<img src="https://skillicons.dev/icons?i=git,github,vercel,postman" height="44" alt="Git, GitHub, Vercel, Postman" />
 
----
+## GitHub activity
 
-## Tech Stack
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=aryamore05&theme=tokyonight&hide_border=true" alt="Contribution streak" />
+  <img src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=aryamore05&theme=tokyonight" alt="Languages by repository" />
+</p>
 
-**Languages**
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=aryamore05&theme=tokyo-night&hide_border=true" width="100%" alt="Contribution activity graph" />
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+## Connect
 
-**Frontend**
+**GitHub:** [@aryamore05](https://github.com/aryamore05)<br />
+**Email:** [aryamore405@gmail.com](mailto:aryamore405@gmail.com)
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-
-**Backend & Database**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-
-**Tools & Platforms**
-
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
-
----
-
-## GitHub Statistics
-
-<div align="center">
-
-![GitHub Stats](https://github-readme-stats.vercel.app/api?username=aryamore05&show_icons=true&theme=tokyonight&hide_border=true)
-
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=aryamore05&layout=compact&theme=tokyonight&hide_border=true)
-
-</div>
-
----
-
-## Let's Connect
-
-- GitHub: [@aryamore05](https://github.com/aryamore05)
-- Email: aryamore405@gmail.com
-
----
-
-<div align="center">
-
-*Always learning. Always building.*
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0F1225,50:4F46E5,100:A78BFA&height=100&section=footer" width="100%" alt="" />
